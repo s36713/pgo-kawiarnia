@@ -4,5 +4,7 @@ public class Main {
         ProduktMenu sernik = new ProduktMenu("124", "Sernik", "Deser", 15.0);
         ProduktMenu herbata = new ProduktMenu("125", "Herbata", "Napoje", 9.5);
 
+        KlientKawiarni klient = new KlientKawiarni(100 , "Jan", "Kowalski", "jkowalski@gmail.com");
+
     }
 }
